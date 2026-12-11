@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+logs/
+reports/
+data/*
+!data/report_content.json
+!data/report_content_*.json
+!data/kepemilikan_latest.json
